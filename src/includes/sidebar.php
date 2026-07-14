@@ -4,6 +4,8 @@ body{
     background:#f8fafc;
 }
 
+
+
 .sidebar{
     width:260px;
     height:100vh;
@@ -38,6 +40,7 @@ body{
     color:#fff;
     letter-spacing:1px;
 }
+
 
 
 .menu-link{
@@ -83,17 +86,6 @@ body{
 }
 
 
-
-.sidebar-footer{
-    text-align:center;
-    color:#94a3b8;
-    font-size:14px;
-    padding:18px 10px;
-    margin-top:100px;
-    border-top:1px solid rgba(255,255,255,.08);
-}
-
-
 .content{
     margin-left:260px;
     padding:25px;
@@ -118,7 +110,6 @@ body{
 
 
 @media(max-width:768px){
-
     .sidebar{
         display:none;
     }
@@ -133,253 +124,163 @@ body{
         height:70px;
     }
 }
-
 </style>
-
 
 
 <button class="btn btn-dark d-md-none mobile-menu-btn"
         data-bs-toggle="offcanvas"
         data-bs-target="#mobileSidebar">
-
     <i class="bi bi-list fs-4"></i>
-
 </button>
-
-
 
 
 <div class="sidebar d-none d-md-block" id="sidebarAccordion">
 
-
     <div class="logo-section">
-
         <img src="../assets/ceblogo.png"
              alt="Logo"
              class="sidebar-logo">
 
         <div class="brand">
             CEB<br>
-            Labour Distribution System
+            Attendance System
         </div>
-
     </div>
 
-
-
     <a class="menu-link" href="dashboard.php">
-
         <i class="bi bi-speedometer2"></i>
         Dashboard
-
     </a>
-
 
 
     <a class="menu-link"
        data-bs-toggle="collapse"
        href="#traineeMenu">
-
         <i class="bi bi-people"></i>
         Trainee
-
     </a>
-
 
     <div class="collapse submenu"
          id="traineeMenu"
          data-bs-parent="#sidebarAccordion">
-
         <a href="add_trainee.php">Add Trainee</a>
         <a href="manage_trainee.php">Manage Trainee</a>
-
     </div>
-
-
-
 
     <a class="menu-link"
        data-bs-toggle="collapse"
        href="#adminMenu">
-
         <i class="bi bi-person-gear"></i>
         Admin
-
     </a>
-
 
     <div class="collapse submenu"
          id="adminMenu"
          data-bs-parent="#sidebarAccordion">
-
         <a href="add_admin.php">Add Admin</a>
         <a href="manage_admin.php">Manage Admin</a>
-
     </div>
-
-
-
-
 
     <a class="menu-link"
        data-bs-toggle="collapse"
        href="#attendanceMenu">
-
         <i class="bi bi-calendar-check"></i>
         Attendance
-
     </a>
-
 
     <div class="collapse submenu"
          id="attendanceMenu"
          data-bs-parent="#sidebarAccordion">
-
         <a href="mark_attendance.php">Mark Attendance</a>
         <a href="view_attendance.php">View Attendance</a>
         <a href="report_attendance.php">Attendance Report</a>
-
     </div>
 
-
-
-
-
+   
     <a class="menu-link" href="issue_paymentform.php">
-
         <i class="bi bi-printer"></i>
         Issue Payment Form
-
     </a>
 
-
-
-  
-
-
 </div>
-
-
 
 
 <div class="offcanvas offcanvas-start text-bg-dark"
      tabindex="-1"
      id="mobileSidebar">
 
-
     <div class="offcanvas-header flex-column position-relative">
-
 
         <img src="assets/images/logo.png"
              alt="Logo"
              class="sidebar-logo mb-2">
 
-
         <h5 class="fw-bold text-white">
             ADMIN PANEL
         </h5>
-
 
         <button type="button"
                 class="btn-close btn-close-white position-absolute top-0 inset-e-0 m-3"
                 data-bs-dismiss="offcanvas">
         </button>
 
-
     </div>
 
-
-
-
     <div class="offcanvas-body" id="mobileSidebarAccordion">
-
 
         <a class="menu-link text-white" href="dashboard.php">
             <i class="bi bi-speedometer2"></i>
             Dashboard
         </a>
 
-
-
         <a class="menu-link text-white"
            data-bs-toggle="collapse"
            href="#mTrainee">
-
             <i class="bi bi-people"></i>
             Trainee
-
         </a>
-
 
         <div class="collapse submenu"
              id="mTrainee"
              data-bs-parent="#mobileSidebarAccordion">
-
             <a href="add_trainee.php">Add Trainee</a>
             <a href="manage_trainee.php">Manage Trainee</a>
-
         </div>
-
-
-
 
         <a class="menu-link text-white"
            data-bs-toggle="collapse"
            href="#mAdmin">
-
             <i class="bi bi-person-gear"></i>
             Admin
-
         </a>
-
 
         <div class="collapse submenu"
              id="mAdmin"
              data-bs-parent="#mobileSidebarAccordion">
-
             <a href="add_admin.php">Add Admin</a>
             <a href="manage_admin.php">Manage Admin</a>
-
         </div>
-
-
-
 
         <a class="menu-link text-white"
            data-bs-toggle="collapse"
            href="#mAttendance">
-
             <i class="bi bi-calendar-check"></i>
             Attendance
-
         </a>
-
 
         <div class="collapse submenu"
              id="mAttendance"
              data-bs-parent="#mobileSidebarAccordion">
-
             <a href="mark_attendance.php">Mark Attendance</a>
             <a href="view_attendance.php">View Attendance</a>
             <a href="report_attendance.php">Attendance Report</a>
-
         </div>
 
-
-
-
+        
         <a class="menu-link text-white" href="issue_paymentform.php">
-
             <i class="bi bi-printer"></i>
             Issue Payment Form
-
         </a>
-
-
-
-        
-
-
 
     </div>
 

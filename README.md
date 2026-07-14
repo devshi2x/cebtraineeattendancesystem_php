@@ -1,4 +1,4 @@
-# CEB Trainee Attendance System
+# CEB Trainee Attendance System (PHP with Composer)
 
 The **CEB Trainee Attendance System** is a PHP-based web application developed to digitize trainee attendance management at the **Ceylon Electricity Board (CEB)**. It enables administrators to manage trainee records, mark daily attendance, and generate attendance reports through a simple and efficient web interface.
 
@@ -168,7 +168,7 @@ composer update
 ```
 
 
-Disclaimer
+## Disclaimer
 
-This project was developed for educational and demonstration purposes only. It does not contain any proprietary source code, confidential information, or internal data belonging to the Ceylon Electricity Board (CEB). 
+This project was developed for educational and demonstration portfolio purposes only. It does not contain any proprietary source code, confidential information, or internal data belonging to the Ceylon Electricity Board (CEB). 
 Any names or references to CEB are used solely to describe the intended use case of the application and do not imply official endorsement or affiliation.

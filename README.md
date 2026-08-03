@@ -26,7 +26,7 @@ Before running the project, ensure you have the following installed:
 - PHP 7.4 or later
 - Composer
 - MySQL/MariaDB
-- Apache Server (XAMPP, WAMP, or Laragon recommended)
+- Apache Server (XAMPP, WAMP)
 
 ## Installation
 
